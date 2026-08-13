@@ -1,0 +1,42 @@
+html, body {
+    overflow: hidden;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: black;
+}
+
+.body
+{
+    background-image: url(Metallica.jfif); 
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;
+    color: white;
+    
+}
+
+.titulos
+{
+    display: flex;
+    justify-content: center;
+    color: red;
+}
+
+.contenedor
+{
+    display: flex;
+    justify-content: center;
+}
+
+.descripcion
+{   
+    background-color: black;
+    flex-direction: column;
+    width: 50%;
+    justify-content: center;
+}
+
+.boton
+{
+    background-color: white;
+    border-radius: 6px;
+    height: 40px;
+    width: 100px;
+}

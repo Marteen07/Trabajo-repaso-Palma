@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Styles.css">    
+    <title>Quiz de guitarras,marcas</title>
+</head>
+<body class="body">
+    <script>
+        const datos = 
+        [
+            {
+                pregunta:"¿A qué marca pertenece el modelo de guitarra Stratocaster?",     
+                opciones: ["1-Gibson", " 2-Fender", " 3-Jackson", " 4-Ibanez"],
+                correcta: 1           
+            },
+            {
+                pregunta:"¿Qué marca tiene contrato con el guitarrista Slash?",     
+                opciones: ["1-Gibson", " 2-Fender", " 3-Jackson", " 4-Ibanez"],
+                correcta: 0           
+            },
+            {
+                pregunta:"¿Qué marca comercializó el icónico pedal OverDrive Tube Screamer?",     
+                opciones: ["1-Gibson", " 2-Fender", " 3-Jackson", " 4-Ibanez"],
+                correcta: 3           
+            },
+            {
+                pregunta:"¿Con que marca tiene contrato el guitarrista Adrian Smith (de Iron Maiden)?",     
+                opciones: ["1-Gibson", " 2-Fender", " 3-Jackson", " 4-Ibanez"],
+                correcta: 2           
+            },
+            {
+                pregunta:"¿Cual de estas marcas fabrica el modelo de guitarra Les Paul?",     
+                opciones: ["1-Gibson", " 2-Fender", " 3-Jackson", " 4-Ibanez"],
+                correcta: 0           
+            }
+        ];
+    </script>    
+    <h1 class = "titulos">Quiz de Guitarras y Marcas</h1>
+    <br>
+    <br>
+    <br>
+    <br>
+        <div class="contenedor">
+            <div class="descripcion">
+                <h3>-¡Bienvenido al Quiz de Guitarras!</h3>
+                <h3>- Este quiz cuenta con 5 preguntas.</h3>
+                <h3>- En cada una de las preguntas tendrá 4 respuestas y solo una será la correcta.</h3>
+                <h3>- Cada respuesta correcta suma 1 punto.</h3>
+                <h3>- Al finalizar se mostrará en pantalla su puntaje.</h3>
+                    <div class="contenedor">
+                    <a href="#seccion1"><button class="boton">COMENZAR</button></a>
+                    </div>
+            </div>
+        </div>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <h1 id="seccion1" class="titulos">PREGUNTA 1</h1>
+        <div class="contenedor">
+            <div class="descripcion">
+            <h2 id="Preguntas"></h2>
+                <div>
+                <h2 id="cont-op"></h2>                
+                <script>
+                    document.getElementById("Preguntas").textContent = datos[0].pregunta;                    
+                    document.getElementById("cont-op").textContent = datos[0].opciones;
+                </script>
+                </div>
+                <div class="contenedor">
+                <input type="number" id="r1" min="1" max="4">
+                </div>
+                <br>
+                    <div class="contenedor">
+                        <button type="button" class="boton" onclick="
+                            if (document.getElementById('r1').value === '') { 
+                                alert('Por favor ingresa una opción antes de continuar'); 
+                            } 
+                            else { 
+                                location.href = '#seccion2'; 
+                            }">Siguiente</button>
+                    </div>
+                <br>
+            </div>
+        </div>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <h1 id="seccion2" class="titulos">PREGUNTA 2</h1>
+            <div class="contenedor">
+                <div class="descripcion">
+                    <h2 id ="Preguntas2"></h2>
+                    <div>
+                    <h2 id="cont-op2"></h2>
+                        <script>
+                        document.getElementById("Preguntas2").textContent = datos[1].pregunta;                    
+                        document.getElementById("cont-op2").textContent = datos[1].opciones;    
+                        </script>
+                    </div>
+                    <div class="contenedor">
+                    <input type="number" id="r2" min="1" max="4">
+                    </div>
+                        <br>
+                        <div class="contenedor">
+                            <button type="button" class="boton" onclick="
+                            if (document.getElementById('r2').value === '') { 
+                                alert('Por favor ingresa una opción antes de continuar'); 
+                            } 
+                            else { 
+                                location.href = '#seccion3'; 
+                            }">Siguiente</button>
+                        </div>
+                    <br>
+                </div>
+            </div>
+            </div>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <h1 id="seccion3" class="titulos">PREGUNTA 3</h1>
+            <div class="contenedor">
+                <div class="descripcion">
+                    <h2 id ="Preguntas3"></h2>
+                    <div>
+                    <h2 id="cont-op3"></h2>
+                        <script>
+                        document.getElementById("Preguntas3").textContent = datos[2].pregunta;                    
+                        document.getElementById("cont-op3").textContent = datos[2].opciones;    
+                    </script>
+                    </div>
+                        <div class="contenedor">
+                        <input type="number" id="r3" min="1" max="4">
+                        </div>
+                        <br>
+                        <div class="contenedor">
+                            <button type="button" class="boton" onclick="
+                            if (document.getElementById('r3').value === '') { 
+                                alert('Por favor ingresa una opción antes de continuar'); 
+                            } 
+                            else { 
+                                location.href = '#seccion4'; 
+                            }">Siguiente</button>
+                        </div>
+                    <br>
+                </div>
+            </div>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <h1 id="seccion4" class="titulos">PREGUNTA 4</h1>
+            <div class="contenedor">
+                <div class="descripcion">
+                    <h2 id ="Preguntas4"></h2>
+                    <div>
+                    <h2 id="cont-op4"></h2>
+                        <script>
+                        document.getElementById("Preguntas4").textContent = datos[3].pregunta;                    
+                        document.getElementById("cont-op4").textContent = datos[3].opciones;    
+                        </script>
+                    </div>
+                        <div class="contenedor">
+                        <input type="number" id="r4" min="1" max="4">
+                        </div>
+                        <br>
+                        <div class="contenedor">
+                            <button type="button" class="boton" onclick="
+                            if (document.getElementById('r4').value === '') { 
+                                alert('Por favor ingresa una opción antes de continuar'); 
+                            } 
+                            else { 
+                                location.href = '#seccion5'; 
+                            }">Siguiente</button>
+                        </div>
+                    <br>
+                </div>
+            </div>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <h1 id="seccion5" class="titulos">PREGUNTA 5</h1>
+            <div class="contenedor">
+                <div class="descripcion">
+                    <h2 id ="Preguntas5"></h2>
+                    <div>
+                    <h2 id="cont-op5"></h2>
+                        <script>
+                        document.getElementById("Preguntas5").textContent = datos[4].pregunta;                    
+                        document.getElementById("cont-op5").textContent = datos[4].opciones;    
+                    </script>
+                    </div>
+                    <div class="contenedor">
+                    <input type="number" id="r5" min="1" max="4">
+                    </div>
+                    <br>    
+                        <div class="contenedor">
+                                <button type="button" class="boton" onclick="
+                                if (document.getElementById('r5').value === '') { 
+                                    alert('Por favor ingresa una opción antes de continuar'); 
+                                } else { 
+                                    location.href = '#seccion6'; 
+                                }">Siguiente</button>
+                        </div>
+                    <br>
+                </div>
+            </div>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+            <h1 id="seccion6" class="titulos">FINAL DE QUIZ</h1>
+                <div class="contenedor">
+                <div class="descripcion">        
+
+            <h2 id="textoCorrectas">Correctas: -</h2>
+            <h2 id="textoIncorrectas">Incorrectas: -</h2>
+            <h2 id="resultadoPorcentaje">Puntaje: - %</h2>
+
+        <div class="contenedor">
+            <button type="button" class="boton" onclick="
+                let totalCorrectas = 0;
+                let totalPreguntas = datos.length; 
+                let respuestas = [
+                    document.getElementById('r1').value,
+                    document.getElementById('r2').value,
+                    document.getElementById('r3').value,
+                    document.getElementById('r4').value,
+                    document.getElementById('r5').value
+                ];
+                datos.forEach((pregunta, i) => 
+                {
+                    if (respuestas[i] == (pregunta.correcta + 1))
+                    {
+                        totalCorrectas = totalCorrectas + 1;
+                    }
+                });
+                let totalIncorrectas = totalPreguntas - totalCorrectas;
+                let porcentaje = (totalCorrectas / totalPreguntas) * 100;
+                document.getElementById('textoCorrectas').textContent = 'Correctas: ' + totalCorrectas;
+                document.getElementById('textoIncorrectas').textContent = 'Incorrectas: ' + totalIncorrectas;
+                document.getElementById('resultadoPorcentaje').textContent = 'Puntaje: ' + porcentaje + '%';">
+                VER PUNTAJE
+            </button>
+            <a href="Inicio.html"><button type="button" class="boton">Reiniciar</button></a>
+        </div>
+    </div>
+</div>
+ 
+</body>
+</html>
