@@ -1,0 +1,28 @@
+Por Martín Herrera 9/9/2026.
+Modelo de exámen.
+1)Arrancando por el archivo html, al notar que el código de Javascript está
+en un archivo externo creo que debería haber una etiqueta para vincular el html con el javascript, tal como se realiza
+con el Css al utilizar un archivo externo. (Es mi suposicion ya que siempre que agregué codigo Js a un html lo hice
+de forma interna con la etiqueta <script>.
+Comprobando la consola del navegador, al ir a la parte de "source" solo aparecen el index.html y el styles.css por
+lo tanto falta la vinculación del Js con el Html.¿Cual es la etiqueta? ni idea la verdad.
+Nota: Analicé el código del App.js y me preocupa que en mi opinión no haya errores. Obviamente los hay, pero 
+probablemente podría identificarlos si primero supiera la etiqueta para vincular el Html con el Js.
+
+En la línea 54 del app.js se usa el bucle For, se indica la instrucción entre parentesis y se abre una llave
+la cual se cierra bastante después, igual esto dudo de marcarlo como un error.
+Desconozco el significado de "AddEventListener" masomenos tengo una con AddEvent pero desconozco a que se refiere con
+"Listener"
+
+En la línea 70 indica
+tarea.completado = !tarea.completada;
+lo que me da duda es que haya tarea.completad O y tarea.completad A . No llegué a entender que quiere 
+realizar tal fragmento de código pero podría ser un error.
+Splice no sé que es y appendchild no sé.
+
+En la línea 102 del Js se inicia un bucle for el cual tiene su condición entre parentesis y después abre un condicional If.
+El tema y mi sospecha es que falta más código 
+otras sospechas de error son en algunos condicionales if donde simplemente se pone una variable pero no una comparacion o indicacion, como que falta código o
+indicacion para entender bajo que situacion se ejecuta tal condicion.
+
+Bueno no encontre errores por que no pude vincular el html con el javascript todavia.
